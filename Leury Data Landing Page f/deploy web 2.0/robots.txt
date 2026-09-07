@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leurydata.it.com/sitemap.xml
